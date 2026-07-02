@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "helvetica neue", sans-serif;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    
+
+}
+#parent{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+#child1{
+    height: 200px;
+    width: 200px;
+    background-color: crimson;
+    
+}
+#child2{
+    height: 200px;
+    width: 200px;
+    background-color: blue;
+    position:absolute;
+    top: 0%;
+    left: 200px;
+
+}
+#child3{
+    height: 200px;
+    width: 200px;
+    background-color: green;
+    position:absolute;
+    top: 0%;
+    left: 400px;
+}

@@ -1,0 +1,50 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    
+}
+#parent{
+    height: 100%;
+    width:100%;
+    background-color:black;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex-wrap: nowrap;
+    overflow: auto;
+}
+#child1{
+    height: 200px;
+    width: 200px;
+    background-color: crimson;
+    border: 3px solid white;
+    flex-shrink: 0;
+    
+}
+#child2{
+    flex-shrink: 0;
+    height: 200px;
+    width: 200px;
+    background-color: teal;
+    border: 3px solid white;
+}
+#child3{
+    flex-shrink: 0;
+    height: 200px;
+    width: 200px;
+    background-color: saddlebrown;
+    border: 3px solid white;
+}
+#child4{
+    flex-shrink: 0;
+    height: 200px;
+    width: 200px;
+    background-color: tan;
+    border: 3px solid white;
+}

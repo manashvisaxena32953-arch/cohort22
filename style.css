@@ -1,0 +1,94 @@
+@font-face{
+    font-family: f1;
+    src: url(./geraldine-personal-use-regular.ttf);
+    *{
+        margin: 0;
+        padding: 0;
+    box-sizing: border-box;}
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    color:pink;
+    background-color: black;
+    font-size: 30px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 200;
+    font-style: italic;
+    text-align: center;
+    text-transform: uppercase;
+}
+#babe{
+    color:orchid ;
+    background-color:greenyellow;
+    font-family: shadow of the deads;
+}
+#para{
+    color: violet;
+    background-color: ivory;
+}
+.uvi{
+    color: purple;
+    background-color: lightblue;
+}
+div{
+    height: 100%;
+    width: 100%;
+    color: indigo;
+    background-color: lightgreen;
+}
+#box1{
+    height: 500px;
+    width: 500px;
+    background: conic-gradient(pink, blue 30deg, green 60deg, yellow 90deg, orange 120deg, red 150deg, purple 180deg, violet 210deg, indigo 240deg, blue 270deg, green 300deg, yellow 330deg, pink 360deg);
+}
+#outer{
+    height: 500px;
+    width: 500px;
+    background: linear-gradient( red, purple, violet, indigo);
+}
+#inner{
+    height: 50%;
+    width: 50%;
+    background: radial-gradient(circle, yellow, orange, red);
+
+}
+#main{
+    height: 200px;
+    width: 200px;
+    background-image: url(https://images.unsplash.com/photo-1724525647065-f948fc102e68?q=80&w=1032&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    background-size: cover;
+    margin-left: 100px;
+    margin-top: 20px;
+    padding-left: 20;
+    border: 10px solid lightpink;
+    border-radius: 20px;
+    
+}
+#jtr{
+    height: 100%;
+    width: 100%;
+    
+    background-image: url(https://images.unsplash.com/photo-1618005198919-d3d4b5a92ead?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+ background-size: cover;
+background-position: center;
+background-color: black;
+text-align: center;
+padding: 40px;
+}
+h1{
+    font-size: 100px;
+    color: euphoria;
+    font-family: f1;
+    font-weight: 100px;
+}
+button{
+    font-size: 12px;
+    color: orchid;
+    background-color: #D5DABB;
+    
+    padding: 10px 12px;
+    
+    font-weight: 400;
+
+}
